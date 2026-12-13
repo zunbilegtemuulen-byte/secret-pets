@@ -1,0 +1,133 @@
+<html>
+<head>
+    <title>secret life of pets</title>
+    <style>
+        body{
+            background-color: #edcfe6;
+            color: #233f46;
+            font-family: Arial;
+        }
+        .sec1{
+            display: grid;
+            grid-template-areas:
+                "nav header header header"
+                "sidebar hero hero hero"
+                "sidebar card1 card2 card3"
+                "footer footer footer footer";
+            grid-template-columns: 1fr 1.3fr 1.3fr 1.3fr;
+            grid-template-rows: 70px 170px 300px 65px;
+            gap: 12px;
+            padding: 15px;
+        }
+        .sec1 div{
+            background-color: #f9f7e6;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .sec1 div.nav{
+            grid-area: nav;
+            background-color: #458b9c;
+            color: white;
+        }
+        .sec1 div.header{
+            grid-area: header;
+            background-color: #2c264e;
+            display: flex;
+            justify-content: center;
+        }
+        .sec1 div.sidebar{
+            grid-area: sidebar;
+            background-color: #3c377c;
+            color: white;
+        }
+        .sec1 div.hero{
+            grid-area: hero;
+            background-color: #5e68c4;
+        }
+        .sec1 div.card1{
+            grid-area: card1;
+        }
+        .sec1 div.card2{
+            grid-area: card2;
+            background-color: #c5bf9d;
+        }
+        .sec1 div.card3{
+            grid-area: card3;
+        }
+        .sec1 div.footer{
+            grid-area: footer;
+            background-color: #26394e;
+            color: white;
+        }
+        img{
+            width: 85%;
+            height: 150px;
+            object-fit: cover;
+            margin-top: 18px;
+            border-radius: 15px;
+        }
+        h1{
+            font-size: 40px;
+        }
+        p{
+            margin: 15px;
+        }
+        a{
+            text-decoration: none;
+            padding: 25px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="sec1">
+
+    <div class="nav">
+        <h2>secret life of pets</h2>
+    </div>
+
+    <div class="header">
+        <a href="index.html">Нүүр</a>
+        <a href="characters.html">Дүрүүд</a>
+        <a href="story.html">Үйл явдал</a>
+        <a href="facts.html">Баримт</a>
+    </div>
+
+    <div class="sidebar">
+        <h2>Киноны тухай</h2>
+        <p>2016 он</p>
+        <p> Illumination Entertainment</p>
+        <p>Адал явдал</p>
+        <p>Инээдмийн кино</p>
+    </div>
+
+    <div class="hero">
+        <h1>secret life of pets</h1>
+        <p>Нөхөрлөл, хайр, адал явдлын тухай хүүхэлдэйн кино.</p>
+    </div>
+
+    <div class="card1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4lf-S3SnXhSgKSP_u0rhcefHkb34APHJezWZPZ_SovA&s=10" referrerpolicy="no-referrer">
+        <h2>secret life of pets</h2>
+        <p>2016 онд гарсан алдартай хүүхэлдэйн кино.</p>
+    </div>
+
+    <div class="card2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrxNs-paQXVdAHWWSEPV7ViwQAlDE_XaFgiKW-GoSnVjvf3K8cPQ-vnsM&s=10" referrerpolicy="no-referrer">
+        <h2>Амьтaд</h2>
+        <p>Амьтдын хөгжилтэй түүх</p>
+    </div>
+
+    <div class="card3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTRRx-L1LKZPBlBiIt4SzRBaZ7_G9jIBK1OtwDOMcLNA&s=10" referrerpolicy="no-referrer">
+        <h2>Адал явдал</h2>
+        <p>Амьтдын нууц амьдралын тухай</p>
+    </div>
+
+    <div class="footer">
+        <p>secret life of pets | temuulen | 2026</p>
+    </div>
+
+</div>
+</body>
+</html>
